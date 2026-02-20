@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<style>
+
+/* GENERAL */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  margin-bottom: 10px;
+}
+
+section {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+/* NAVBAR */
+nav {
+  background: #222;
+  color: white;
+  padding: 15px;
+  position: sticky;
+  top: 0;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: orange;
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://picsum.photos/1200/800');
+  color: white;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-content img {
+  width: 150px;
+  border-radius: 20%;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: 40px;
+}
+
+.hero span {
+  color: orange;
+}
+
+.btn {
+  display: inline-block;
+  background: orange;
+  color: white;
+  padding: 12px 25px;
+  margin-top: 20px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.btn:hover {
+  background: darkorange;
+}
+
+/* ABOUT */
+.about {
+  background: #f4f4f4;
+}
+
+.about p {
+  max-width: 700px;
+  margin: auto;
+}
+
+/* SKILLS */
+.skills {
+  background: #222;
+  color: white;
+}
+
+.skill-box {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.skill {
+  background: orange;
+  padding: 15px 25px;
+  border-radius: 5px;
+}
+
+/* PROJECTS */
+.projects {
+  background: #f4f4f4;
+}
+
+.project-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.project {
+  background: white;
+  width: 300px;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.project img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* CONTACT */
+.contact {
+  background: #222;
+  color: white;
+}
+
+form {
+  max-width: 500px;
+  margin: auto;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+button {
+  background: orange;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+}
+
+button:hover {
+  background: darkorange;
+}
+
+/* FOOTER */
+footer {
+  background: black;
+  color: white;
+  padding: 20px;
+}
+
+.container {
+    width: 80%;
+    margin: 30px auto;
+    background: white;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+/* HEADER */
+.header {
+    text-align: center;
+}
+
+.header img {
+    width: 120px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+.header h1 {
+    margin: 5px;
+}
+
+.header h3 {
+    color: orange;
+    margin: 5px;
+}
+input {
+    width: 90%;
+    padding: 8px;
+    margin: 5px;
+}
+
+button {
+    padding: 10px;
+    background: orange;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: darkorange;
+}
+
+.result {
+    margin-top: 15px;
+    font-size: 18px;
+    font-weight: bold;
+}
+</style>
+
+</head>
+<body>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <img src="profile.JPEG" alt="Profile">
+    <h1>Hello, I'm <span>Nadine</span></h1>
+    <h2>Frontend Developer</h2>
+    <p>I build modern and responsive websites.</p>
+    <a href="#projects" class="btn">View My Work</a>
+  </div>
+</section>
+
+
+<section class="about" id="about">
+  <h2>About Me</h2>
+  <p>
+    I am a passionate frontend developer who loves creating beautiful and responsive websites. 
+    I enjoy learning new technologies and improving my skills every day.
+  </p>
+</section>
+
+
+<section class="skills" id="skills">
+  <h2>My Skills</h2>
+  <div class="skill-box">
+    <div class="skill">HTML</div>
+    <div class="skill">CSS</div>
+    <div class="skill">JavaScript</div>
+    <div class="skill">Responsive Design</div>
+  </div>
+</section>
+
+
+<section class="projects" id="projects">
+  <h2>My Projects</h2>
+  <div class="project-container">
+    
+    <div class="project">
+      <img src="https://picsum.photos/300/200" alt="">
+      <h3>Portfolio Website</h3>
+      <p>A personal portfolio website built with HTML and CSS.</p>
+    </div>
+
+    <div class="project">
+      <img src="https://picsum.photos/301/200" alt="">
+      <h3>Landing Page</h3>
+      <p>Responsive landing page for business.</p>
+    </div>
+
+    <div class="project">
+      <img src="https://picsum.photos/302/200" alt="">
+      <h3>Calculator</h3>
+      <p>Simple calculator using JavaScript.</p>
+    </div>
+
+  </div>
+</section>
+
+<div class="container">
+
+    
+    <div class="header">
+        <img src="https://picsum.photos/200" alt="Profile Picture">
+        <h1>UWAMARIYA Nadine</h1>
+        <h3>Frontend Developer</h3>
+    </div>
+
+    
+    <div class="section contact">
+        <h2>Contact</h2>
+        <p>📞 Phone: +250 793174437</p>
+        <p>📧 Email: uwamariyanadine467@gmail.com</p>
+        <p>📍 Location: Kigali, Rwanda</p>
+    </div>
+
+    
+    <div class="section">
+        <h2>Profile</h2>
+        <p>
+            I am a motivated student with basic knowledge in web development.
+            I enjoy creating websites using HTML and CSS and learning new technologies.
+        </p>
+    </div>
+
+    
+    <div class="section">
+        <h2>Education</h2>
+        <p><strong>High School</strong> - Your School Name</p>
+        <p>Option: Computer Science</p>
+    </div>
+
+    
+    <div class="section">
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript (Basic)</li>
+            <li>Networking Basics</li>
+            <li>Communication</li>
+        </ul>
+    </div>
+
+    
+    <div class="section">
+        <h2>Projects</h2>
+        <ul>
+            <li><strong>Portfolio Website:</strong> Built using HTML & CSS</li>
+            <li><strong>Landing Page:</strong> Responsive design</li>
+            <li><strong>Calculator:</strong> Simple JavaScript app</li>
+        </ul>
+    </div>
+
+    
+    <div class="section">
+        <h2>Languages</h2>
+        <ul>
+            <li>English</li>
+            <li>Kinyarwanda</li>
+            <li>French (Basic)</li>
+        </ul>
+    </div>
+<!-- Calculator -->
+<div class="container">
+    <h2>GPA Calculator</h2>
+
+    <p>Enter Marks (0 - 100)</p>
+
+    <input type="number" id="sub1" placeholder="Subject 1"><br>
+    <input type="number" id="sub2" placeholder="Subject 2"><br>
+    <input type="number" id="sub3" placeholder="Subject 3"><br>
+
+    <button onclick="calculate()">Calculate GPA</button>
+
+    <div class="result" id="result">GPA: 0.00</div>
+</div>
+
+<script>
+
+function calculate() {
+
+    let s1 = parseFloat(document.getElementById("sub1").value);
+    let s2 = parseFloat(document.getElementById("sub2").value);
+    let s3 = parseFloat(document.getElementById("sub3").value);
+
+    let g1 = convert(s1);
+    let g2 = convert(s2);
+    let g3 = convert(s3);
+
+    let gpa = (g1 + g2 + g3) / 3;
+
+    document.getElementById("result").innerHTML = "GPA: " + gpa.toFixed(2);
+}
+
+function convert(mark) {
+    if (mark >= 80) return 4;
+    if (mark >= 70) return 3;
+    if (mark >= 60) return 2;
+    if (mark >= 50) return 1;
+    return 0;
+}
+
+</script>
+
+<section class="contact" id="contact">
+  <h2>Contact Me</h2>
+  <form>
+    <input type="text" placeholder="Your Name">
+    <input type="email" placeholder="Your Email">
+    <textarea placeholder="Your Message"></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+
+<footer>
+  <p>© 2026 Nadine Portfolio</p>
+</footer>
+
+</body>
+</html>
